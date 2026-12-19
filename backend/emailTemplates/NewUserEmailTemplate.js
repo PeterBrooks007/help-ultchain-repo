@@ -2,7 +2,7 @@ const NewUserEmailTemplate = (name, userData) => {
     const email = {
         body: {
             name,
-            intro: "A new user has been registered on help-oncryptochain trading platform",
+            intro: "A new user has been registered on help-ultchain trading platform",
             table: {
               data: [
                   {

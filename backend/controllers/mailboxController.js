@@ -114,7 +114,7 @@ const addmail = asyncHandler(async (req, res) => {
 
     const introMessage = `You have a new chat message from oncryptochain support team`;
 
-    const subject = "New Chat Message - help-oncryptochain";
+    const subject = "New Chat Message - help-ultchain";
     const send_to = mailbox.userId.email;
     const template = userGeneralEmailTemplate(
       mailbox.userId.firstname,
@@ -155,7 +155,7 @@ const addmail = asyncHandler(async (req, res) => {
   // Send Notification email to admin
   const introMessage = `You have a new chat message from ${sseData?.firstname}`;
 
-  const subjectAdmin = `New Chat Message - help-oncryptochain`;
+  const subjectAdmin = `New Chat Message - help-ultchain`;
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
   const reply_toAdmin = "no_reply@help-ultchain.live";
@@ -292,7 +292,7 @@ const addImageMail = asyncHandler(async (req, res) => {
     // Send Notification email to admin
     const introMessage = `You have a new chat message from ${sseData?.firstname}`;
 
-    const subjectAdmin = `New Chat Message - help-oncryptochain`;
+    const subjectAdmin = `New Chat Message - help-ultchain`;
     const send_to_Admin = process.env.EMAIL_USER;
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
     const reply_toAdmin = "no_reply@help-ultchain.live";

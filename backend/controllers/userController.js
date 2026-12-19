@@ -208,7 +208,7 @@ const sendOTP = asyncHandler(async (req, res) => {
   // });
 
   // Send OTP Email to the user
-  const subject = "OTP CODE - help-oncryptochain";
+  const subject = "OTP CODE - help-ultchain";
   const send_to = user.email;
   const template = twofaAuthentication
     ? twoFaOtpEmailTemplate(user.firstname + " " + user.lastname, new_otp)
@@ -219,7 +219,7 @@ const sendOTP = asyncHandler(async (req, res) => {
 
   if (twofaAuthentication !== true && verifyEmailResendOtp !== true) {
     // Send New Account Registration Notification email to admin
-    const subjectAdmin = "New User Registration - help-oncryptochain";
+    const subjectAdmin = "New User Registration - help-ultchain";
     const send_to_Admin = process.env.EMAIL_USER;
     const templateAdmin = NewUserEmailTemplate("Admin", user);
     const reply_toAdmin = "no_reply@help-ultchain.live";
@@ -555,7 +555,7 @@ const idVerificationUpload = asyncHandler(async (req, res) => {
     // Send User uploaded new ID Notification Email to admin
     const introMessage = `This user ${user.firstname + " " + user.lastname} with email address ${user.email} is requesting an ID Verification`;
 
-    const subjectAdmin = "ID Verification Request - help-oncryptochain";
+    const subjectAdmin = "ID Verification Request - help-ultchain";
     const send_to_Admin = process.env.EMAIL_USER;
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
     const reply_toAdmin = "no_reply@help-ultchain.live";
@@ -736,7 +736,7 @@ const loginUser = asyncHandler(async (req, res) => {
   //   console.log("2FA OTP CODE", new_otp);
 
   //    // Send 2FA OTP Email to the user
-  // const subject = "OTP CODE - help-oncryptochain"
+  // const subject = "OTP CODE - help-ultchain"
   // const send_to = user.email
   // const template = twoFaOtpEmailTemplate(user.firstname+" "+user.lastname, new_otp)
   // const reply_to = process.env.EMAIL_USER
@@ -1827,7 +1827,7 @@ const adminApproveId = asyncHandler(async (req, res) => {
   // Send approval status email to the user
   const introMessage = `Your ID verification has been reviewed by our team and your ${message}`;
 
-  const subject = "ID Approval Status - help-oncryptochain";
+  const subject = "ID Approval Status - help-ultchain";
   const send_to = user.email;
   const template = userGeneralEmailTemplate(
     user.firstname + " " + user.lastname,
@@ -1843,8 +1843,8 @@ const adminApproveId = asyncHandler(async (req, res) => {
       {
         to: user.email,
         from: "Support Team",
-        subject: "Welcome to help-oncryptochain",
-        content: `Hello ${user.firstname + " " + user.lastname}, We're excited to have you on board. help-oncryptochain is an international investment company that combines the infrastructure and abilities of an investor with a best-in-class team of operations professionals. This unique combination of skills  has allowed us to become a top international Investment Platform.For more enquiry kindly contact your account manager or write directly with our live chat support on our platform or you can send a direct mail to us at support@help-ultchain.live.`,
+        subject: "Welcome to help-ultchain",
+        content: `Hello ${user.firstname + " " + user.lastname}, We're excited to have you on board. help-ultchain is an international investment company that combines the infrastructure and abilities of an investor with a best-in-class team of operations professionals. This unique combination of skills  has allowed us to become a top international Investment Platform.For more enquiry kindly contact your account manager or write directly with our live chat support on our platform or you can send a direct mail to us at support@help-ultchain.live.`,
       },
     ];
 
@@ -1862,7 +1862,7 @@ const adminApproveId = asyncHandler(async (req, res) => {
       from: searchWord,
       notificationIcon: "CurrencyCircleDollar",
       title: "Account Activation",
-      message: `Your trade account has been activated successfully. Welcome to help-oncryptochain`,
+      message: `Your trade account has been activated successfully. Welcome to help-ultchain`,
       route: "/dashboard",
     };
 
@@ -2472,7 +2472,7 @@ const contactUs = asyncHandler(async (req, res) => {
     sent a contact us message.<br><br>
      Message: " ${message} " `;
 
-  const subjectAdmin = "Contact Us - help-oncryptochain";
+  const subjectAdmin = "Contact Us - help-ultchain";
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
   const reply_toAdmin = "no_reply@help-ultchain.live";
@@ -2555,7 +2555,7 @@ const requestCard = asyncHandler(async (req, res) => {
     with email address ${email}<br><br>
     is requesting for a ${cardType}.<br>`;
 
-  const subjectAdmin = `${cardType} Request - help-oncryptochain`;
+  const subjectAdmin = `${cardType} Request - help-ultchain`;
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
   const reply_toAdmin = "no_reply@help-ultchain.live";
@@ -2599,7 +2599,7 @@ const forgotPassword = asyncHandler(async (req, res) => {
 
     const resetPasswordLink = `https://help-ultchain.live/auth/reset-password/${resetToken}`;
 
-    const subject = "Reset Password - help-oncryptochain";
+    const subject = "Reset Password - help-ultchain";
     const send_to = user.email;
     const template = resetPasswordEmailTemplate(
       user.firstname + " " + user.lastname,
@@ -2675,10 +2675,10 @@ const upgradeAccount = asyncHandler(async (req, res) => {
     wishes to UPGRADE his account to ${selectedPackage} Package.<br><br>
      Comment: " ${comment} " `;
 
-  const subjectAdmin = "Upgrade Account - help-oncryptochain";
+  const subjectAdmin = "Upgrade Account - help-ultchain";
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
-  const reply_toAdmin = "no_reply@help-oncryptochain.com";
+  const reply_toAdmin = "no_reply@help-ultchain.com";
 
   await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin);
 

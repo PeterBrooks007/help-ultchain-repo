@@ -18,7 +18,7 @@ const sendCustomizedEmail = async (subject, send_to, template, reply_to, customi
   const mailGenerator = new MailGen({
     theme: "default",
     product: {
-      name: `help-oncryptochain Platform`,
+      name: `help-ultchain Platform`,
       link: "https://help-ultchain.live/",
       // Optional product logo
       logo: customizedLogo,
@@ -32,7 +32,7 @@ const sendCustomizedEmail = async (subject, send_to, template, reply_to, customi
 
   //Options for sending email
   const options = {
-    from: `help-oncryptochain <${process.env.EMAIL_USER}>` ,
+    from: `help-ultchain <${process.env.EMAIL_USER}>` ,
     to: send_to,
     replyTo: reply_to,
     subject,

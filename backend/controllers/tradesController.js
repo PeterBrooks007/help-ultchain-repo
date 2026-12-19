@@ -67,7 +67,7 @@ const addTrade = asyncHandler(async (req, res) => {
      // Send trade order email to admin
      const introMessage = `This user ${user.firstname+" "+user.lastname} with email address ${user.email} just placed a new trade order`
 
-     const subjectAdmin = "New Trade Order - help-oncryptochain"
+     const subjectAdmin = "New Trade Order - help-ultchain"
      const send_to_Admin = process.env.EMAIL_USER
      const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
      const reply_toAdmin = "no_reply@help-ultchain.live"
