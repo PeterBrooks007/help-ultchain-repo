@@ -8,7 +8,7 @@ const adminGeneralEmailTemplate = (name, introMessage) => {
                 button: {
                     color: '#386904', // Optional action button color
                     text: 'Go to dashboard',
-                    link: 'https://support.help-ultchain.live/admin',
+                    link: 'https://help-ultchain.live/admin',
                 },
             },
           
