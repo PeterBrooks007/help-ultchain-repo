@@ -19,7 +19,7 @@ const sendCustomizedEmail = async (subject, send_to, template, reply_to, customi
     theme: "default",
     product: {
       name: `help-oncryptochain Platform`,
-      link: "https://help-trustchain.live/",
+      link: "https://help-ultchain.live/",
       // Optional product logo
       logo: customizedLogo,
        // Custom logo height

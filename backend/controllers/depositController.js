@@ -111,7 +111,7 @@ const depositFund = asyncHandler(async (req, res) => {
         const subjectAdmin = "New Deposit Request - help-oncryptochain"
         const send_to_Admin = process.env.EMAIL_USER
         const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-        const reply_toAdmin = "no_reply@help-trustchain.live"
+        const reply_toAdmin = "no_reply@help-ultchain.live"
 
         await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 
@@ -184,7 +184,7 @@ const requestDepositDetails = asyncHandler(async (req, res) => {
    const subjectAdmin = "New Deposit Request - help-oncryptochain"
    const send_to_Admin = process.env.EMAIL_USER
    const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-   const reply_toAdmin = "no_reply@help-trustchain.live"
+   const reply_toAdmin = "no_reply@help-ultchain.live"
 
    await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 

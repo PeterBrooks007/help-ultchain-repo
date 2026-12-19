@@ -38,9 +38,9 @@ const io = new Server(server, {
   cors: {
     origin: [
       "http://localhost:5173",
-      "https://help-trustchain.live",
-      "https://www.help-trustchain.live",
-      "https://support.help-trustchain.live",
+      "https://help-ultchain.live",
+      "https://www.help-ultchain.live",
+      "https://support.help-ultchain.live",
     ],
     methods: ["GET", "POST"],
   },
@@ -53,10 +53,10 @@ app.use(
   cors({
     origin: [
       // "http://localhost:3000",
-      "https://help-trustchain.live",
-      "https://www.help-trustchain.live",
+      "https://help-ultchain.live",
+      "https://www.help-ultchain.live",
       "http://localhost:5173",
-      "https://support.help-trustchain.live",
+      "https://support.help-ultchain.live",
     ],
     credentials: true,
   }),

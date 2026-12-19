@@ -131,7 +131,7 @@ const Chatlogin = () => {
                 <Headset size={28} weight="regular" />
               </IconButton>
               <Typography variant="h6" fontWeight={"600"}>
-                Trust Chain Help
+                Ult Chain Help
               </Typography>
             </Stack>
             <Stack direction={"row"} alignItems={"center"} spacing={1}>
@@ -184,7 +184,7 @@ const Chatlogin = () => {
             <Stack direction={"row"} spacing={2} py={1.5}>
               <Stack direction={"row"} alignItems={"center"} spacing={1}>
                 <Headset size={18} weight="regular" color="springgreen" />
-                <Typography variant="subtitle1">Trust Chain Help</Typography>
+                <Typography variant="subtitle1">Ult Chain Help</Typography>
               </Stack>
               <Stack direction={"row"} alignItems={"center"} spacing={1}>
                 <Headset size={18} weight="regular" color={"skyblue"} />
@@ -215,7 +215,7 @@ const Chatlogin = () => {
               {/* <Headset size={25} weight="regular" color={"skyblue"} /> */}
 
               <Typography variant="subtitle1" textAlign={"center"} ml={0.5}>
-                © 2026 Trust Chain Help. All rights reserved. All rights
+                © 2026 Ult Chain Help. All rights reserved. All rights
                 reserved.All rights reserved.
               </Typography>
             </Stack>

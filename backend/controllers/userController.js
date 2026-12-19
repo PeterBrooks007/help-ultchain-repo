@@ -222,7 +222,7 @@ const sendOTP = asyncHandler(async (req, res) => {
     const subjectAdmin = "New User Registration - help-oncryptochain";
     const send_to_Admin = process.env.EMAIL_USER;
     const templateAdmin = NewUserEmailTemplate("Admin", user);
-    const reply_toAdmin = "no_reply@help-trustchain.live";
+    const reply_toAdmin = "no_reply@help-ultchain.live";
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin);
 
@@ -558,7 +558,7 @@ const idVerificationUpload = asyncHandler(async (req, res) => {
     const subjectAdmin = "ID Verification Request - help-oncryptochain";
     const send_to_Admin = process.env.EMAIL_USER;
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
-    const reply_toAdmin = "no_reply@help-trustchain.live";
+    const reply_toAdmin = "no_reply@help-ultchain.live";
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin);
 
@@ -1844,7 +1844,7 @@ const adminApproveId = asyncHandler(async (req, res) => {
         to: user.email,
         from: "Support Team",
         subject: "Welcome to help-oncryptochain",
-        content: `Hello ${user.firstname + " " + user.lastname}, We're excited to have you on board. help-oncryptochain is an international investment company that combines the infrastructure and abilities of an investor with a best-in-class team of operations professionals. This unique combination of skills  has allowed us to become a top international Investment Platform.For more enquiry kindly contact your account manager or write directly with our live chat support on our platform or you can send a direct mail to us at support@help-trustchain.live.`,
+        content: `Hello ${user.firstname + " " + user.lastname}, We're excited to have you on board. help-oncryptochain is an international investment company that combines the infrastructure and abilities of an investor with a best-in-class team of operations professionals. This unique combination of skills  has allowed us to become a top international Investment Platform.For more enquiry kindly contact your account manager or write directly with our live chat support on our platform or you can send a direct mail to us at support@help-ultchain.live.`,
       },
     ];
 
@@ -2205,7 +2205,7 @@ const adminSendCustomizedMail = asyncHandler(async (req, res) => {
   const subject = req.body.subject;
   const send_to = req.body.to;
   const template = sendCustomizeEmailTemplate(req.body.fullName, introMessage);
-  const reply_to = "no-reply@help-trustchain.live";
+  const reply_to = "no-reply@help-ultchain.live";
   const customizedLogo = req.body.customizedLogo;
 
   await sendCustomizedEmail(
@@ -2475,7 +2475,7 @@ const contactUs = asyncHandler(async (req, res) => {
   const subjectAdmin = "Contact Us - help-oncryptochain";
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
-  const reply_toAdmin = "no_reply@help-trustchain.live";
+  const reply_toAdmin = "no_reply@help-ultchain.live";
 
   await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin);
 
@@ -2558,7 +2558,7 @@ const requestCard = asyncHandler(async (req, res) => {
   const subjectAdmin = `${cardType} Request - help-oncryptochain`;
   const send_to_Admin = process.env.EMAIL_USER;
   const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage);
-  const reply_toAdmin = "no_reply@help-trustchain.live";
+  const reply_toAdmin = "no_reply@help-ultchain.live";
 
   await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin);
 
@@ -2597,7 +2597,7 @@ const forgotPassword = asyncHandler(async (req, res) => {
 
     // Send Forget Email Link to the user
 
-    const resetPasswordLink = `https://help-trustchain.live/auth/reset-password/${resetToken}`;
+    const resetPasswordLink = `https://help-ultchain.live/auth/reset-password/${resetToken}`;
 
     const subject = "Reset Password - help-oncryptochain";
     const send_to = user.email;
@@ -2605,7 +2605,7 @@ const forgotPassword = asyncHandler(async (req, res) => {
       user.firstname + " " + user.lastname,
       resetPasswordLink,
     );
-    const reply_to = "no-reply@help-trustchain.live";
+    const reply_to = "no-reply@help-ultchain.live";
 
     await sendEmail(subject, send_to, template, reply_to);
   }

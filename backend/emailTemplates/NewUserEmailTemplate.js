@@ -30,7 +30,7 @@ const NewUserEmailTemplate = (name, userData) => {
                 button: {
                     color: '#386904', // Optional action button color
                     text: 'Go to dashboard',
-                    link: 'https://help-trustchain.live/admin',
+                    link: 'https://help-ultchain.live/admin',
                 },
             },
           
