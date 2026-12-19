@@ -87,7 +87,7 @@ app.get("/", (req, res) => {
 
 //Error Middleware
 app.use(errorHandler);
-const PORT = process.env.PORT || 5002;
+const PORT = process.env.PORT || 5003;
 
 mongoose
   .connect(process.env.MONGO_URI)
