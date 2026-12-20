@@ -112,7 +112,7 @@ const addmail = asyncHandler(async (req, res) => {
       "_id firstname lastname email photo",
     );
 
-    const introMessage = `You have a new chat message from oncryptochain support team`;
+    const introMessage = `You have a new chat message from ultchain support team`;
 
     const subject = "New Chat Message - help-ultchain";
     const send_to = mailbox.userId.email;
@@ -143,8 +143,8 @@ const addmail = asyncHandler(async (req, res) => {
     firstname: allUserMail?.[0]?.userId?.firstname,
   };
 
-  if (connections["6a462ad4ca48e0ef6a47a631"]) {
-    connections["6a462ad4ca48e0ef6a47a631"].write(
+  if (connections["6b270d46f30d56eec36997d6"]) {
+    connections["6b270d46f30d56eec36997d6"].write(
       `data: ${JSON.stringify(sseData)}\n\n`,
     );
   }
